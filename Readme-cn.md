@@ -6,7 +6,7 @@
 ![Platform](https://img.shields.io/badge/platform-Cross--Agent-blue.svg)
 ![Language](https://img.shields.io/badge/language-%E4%B8%AD%E6%96%87-red.svg)
 
-**语言**: [中文](README.md) | [English](README-EN.md)
+**语言**: [中文](README-cn.md) | [English](README.md)
 
 <!-- 图1：顶部横幅图 → 建议尺寸 1200×630（约 1.9:1），放置于本行下方 -->
 
