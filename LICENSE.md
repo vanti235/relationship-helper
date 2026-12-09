@@ -1,6 +1,10 @@
+# MIT License / MIT 许可证
+
+## English
+
 MIT License
 
-Copyright (c) 2026 vanti235
+Copyright (c) 2026 Relationship Helper contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +23,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## 中文
+
+MIT 许可证
+
+版权所有 (c) 2026 Relationship Helper 贡献者
+
+特此免费授予任何获得本软件及相关文档（以下简称"软件"）副本的人以下权利：在不受限制的情况下处理本软件，包括但不限于使用、复制、修改、合并、发布、分发、再许可和/或销售软件副本的权利，以及允许获得本软件的人据此行事的权利，但须遵守以下条件：
+
+上述版权声明和本许可声明应包含在所有软件副本或主要部分中。
+
+本软件按"原样"提供，不附带任何形式的明示或暗示担保，包括但不限于对适销性、特定用途适用性和非侵权性的担保。在任何情况下，作者或版权持有人均不对任何索赔、损害或其他责任承担责任，无论该责任是因合同、侵权或其他原因而产生，且与本软件或本软件的使用或其他处理方式相关。
