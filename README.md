@@ -132,7 +132,7 @@ For deeper, more personalized support, you are welcome to connect with our profe
 We welcome contributions and discussions around this project. The following files define our collaboration rules and security commitments:
 
 - [Contributing (CONTRIBUTING.md)](CONTRIBUTING.md) — how to report issues and contribute
-- [Code of Conduct (CODE_OF_CONDUCT.md)](CODE_OF_CONDUCT.md) — respect and inclusion standards for community participation
+- [Code of Conduct (CODE_OF_CONDUCT.md)](Code_of_Conduct.md) — respect and inclusion standards for community participation
 - [Security Policy (SECURITY.md)](SECURITY.md) — vulnerability reporting and response process
 - [License (LICENSE.md)](LICENSE.md) — the project's open-source license terms
 
