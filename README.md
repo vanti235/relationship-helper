@@ -3,7 +3,6 @@ An AI-assisted skill for romantic and marital relationship dilemmas: **psycholog
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-Cross--Agent-blue.svg)
-![Language](https://img.shields.io/badge/language-English-red.svg)
 
 **Language**: [English](README.md) | [中文](Readme-cn.md)
 
