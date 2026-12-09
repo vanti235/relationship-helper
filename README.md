@@ -5,7 +5,7 @@ An AI-assisted skill for romantic and marital relationship dilemmas: **psycholog
 ![Platform](https://img.shields.io/badge/platform-Cross--Agent-blue.svg)
 ![Language](https://img.shields.io/badge/language-English-red.svg)
 
-**Language**: [English](README-EN.md) | [中文](README-cn.md)
+**Language**: [English](README.md) | [中文](README-cn.md)
 
 <!-- Image 1: top banner → recommended size 1200×630 (≈1.9:1), placed below this line -->
 
