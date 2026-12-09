@@ -5,7 +5,7 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-Cross--Agent-blue.svg)
 
-**语言**: [中文](README-cn.md) | [English](README.md)
+**语言**: [中文](Readme-cn.md) | [English](README.md)
 
 <!-- 图1：顶部横幅图 → 建议尺寸 1200×630（约 1.9:1），放置于本行下方 -->
 
