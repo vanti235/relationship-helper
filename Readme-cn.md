@@ -136,7 +136,7 @@
 欢迎参与本项目的建设与讨论。以下文件定义了项目的协作规则与安全承诺：
 
 - [贡献指南（CONTRIBUTING.md）](CONTRIBUTING.md) — 如何提交 Issue、贡献内容与流程规范
-- [行为准则（CODE_OF_CONDUCT.md）](CODE_OF_CONDUCT.md) — 社区参与的尊重与包容规范
+- [行为准则（CODE_OF_CONDUCT.md）](Code_of_Conduct.md) — 社区参与的尊重与包容规范
 - [安全政策（SECURITY.md）](SECURITY.md) — 漏洞报告与响应流程
 - [许可证（LICENSE.md）](LICENSE.md) — 项目的开源许可条款
 
