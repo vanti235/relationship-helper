@@ -4,7 +4,6 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-Cross--Agent-blue.svg)
-![Language](https://img.shields.io/badge/language-%E4%B8%AD%E6%96%87-red.svg)
 
 **语言**: [中文](README-cn.md) | [English](README.md)
 
